@@ -51,16 +51,16 @@ npm start -- "Una tormenta eléctrica amenaza la ciudad flotante" "Aerópolis, u
 **Primera ejecución:**
 
 ```text
-Paso 1: mundo guardado en data/mundo_93a58821.json
-Paso 2: verso guardado en versos/mundo_93a58821.txt
-Paso 3: audio guardado en audios/mundo_93a58821.wav
+Paso 1: mundo guardado en data/mundo_62ed257a.json
+Paso 2: verso guardado en versos/mundo_62ed257a.txt
+Paso 3: audio guardado en audios/mundo_62ed257a.wav
 Listo. Escucha la carpeta audios/
 ```
 
 **Segunda ejecución con los mismos datos (reutilización sin consumir cuota):**
 
 ```text
-Paso 1: mundo guardado en data/mundo_93a58821.json
+Paso 1: mundo guardado en data/mundo_62ed257a.json
 Paso 2: el verso ya existía, no se llamó al modelo de texto.
 Paso 3: el audio ya existía, no se llamó al modelo de voz.
 Listo. Escucha la carpeta audios/
