@@ -1,0 +1,23 @@
+{
+  "name": "versos-ia",
+  "version": "1.0.0",
+  "description": "Programa de consola que genera versos literarios narrados en audio para mundos imaginarios.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "versos",
+    "ia",
+    "tts",
+    "videojuegos",
+    "mundos-imaginarios"
+  ],
+  "author": "Salome Lopez Estrada",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "object-hash": "^3.0.0"
+  }
+}
